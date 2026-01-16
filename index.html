@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>239</title>
+    <meta name="google" content="notranslate" />
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="https://unpkg.com/css-doodle@0.34.7/css-doodle.min.js"></script>
+  </head>
+  <body>
+    <css-doodle click-to-update>
+  <style>
+    @grid: 18 / 100vmax / #0a0c27;
+    --hue: calc(180 + 1.5 * @x * @y);
+    background: hsl(var(--hue), 50%, 70%);
+    margin: -.5px;
+    transition: @r(.5s) ease;
+    clip-path: polygon(@p(
+      '0 0, 100% 0, 100% 100%',
+      '0 0, 100% 0, 0 100%',
+      '0 0, 100% 100%, 0 100%',
+      '100% 0, 100% 100%, 0 100%'
+    ));
+  </style>
+</css-doodle>
+  </body>
+</html>
